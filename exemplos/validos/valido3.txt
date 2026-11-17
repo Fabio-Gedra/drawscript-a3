@@ -1,0 +1,4 @@
+tela(320, 240);
+// Aceita 0 e cores em hexadecimal
+circulo(0, 0, 0) preencher #FF8800;
+linha(0, 0, 50, 50) traco #00aaff;

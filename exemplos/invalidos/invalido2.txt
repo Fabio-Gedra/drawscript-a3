@@ -1,0 +1,2 @@
+tela(400, 300);
+circulo(10, 20) preencher azul;

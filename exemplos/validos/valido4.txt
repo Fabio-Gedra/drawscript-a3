@@ -1,0 +1,7 @@
+tela(640, 480);
+grupo mover(100, 200) girar(45) {
+  retangulo(0, 0, 30, 20) preencher azul;
+}
+grupo {
+  circulo(30, 30, 10);
+}

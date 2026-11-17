@@ -1,0 +1,11 @@
+tela(400, 300);
+retangulo(50, 150, 200, 60) preencher azul;
+grupo mover(70, 190) {
+  circulo(0, 0, 25) preencher preto;
+  grupo girar(45) {
+    linha(0, 0, 20, 0) traco branco espessura 2;
+  }
+}
+grupo mover(200, 190) {
+  circulo(0, 0, 25) preencher #222222;
+}
