@@ -1,0 +1,2 @@
+tela(0, 300);
+retangulo(10, 20, 0, 60) preencher azul;

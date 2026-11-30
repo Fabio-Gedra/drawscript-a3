@@ -1,0 +1,31 @@
+tela(700, 420);
+// Carro azul: fundo e estrada
+retangulo(0, 0, 700, 420) preencher #F5FAFF traco #F5FAFF;
+linha(0, 350, 700, 350) traco #747E91 espessura 5;
+
+// A origem do carro fica no seu canto superior esquerdo.
+grupo mover(120, 95) {
+  retangulo(0, 75, 430, 130) preencher azul traco preto espessura 3;
+  retangulo(90, 10, 240, 90) preencher azul traco preto espessura 3;
+  retangulo(110, 24, 90, 60) preencher #A8E0FF traco preto espessura 2;
+  retangulo(220, 24, 90, 60) preencher #A8E0FF traco preto espessura 2;
+  linha(210, 24, 210, 85) traco preto espessura 3;
+  retangulo(385, 118, 40, 24) preencher amarelo;
+  retangulo(4, 118, 20, 24) preencher vermelho;
+
+  // Rodas: cada grupo filho tem sua própria origem.
+  grupo mover(100, 205) {
+    circulo(0, 0, 51) preencher preto;
+    circulo(0, 0, 25) preencher branco;
+    grupo girar(45) {
+      linha(0, 0, 24, 0) traco preto espessura 5;
+    }
+  }
+  grupo mover(330, 205) {
+    circulo(0, 0, 51) preencher preto;
+    circulo(0, 0, 25) preencher branco;
+    grupo girar(45) {
+      linha(0, 0, 24, 0) traco preto espessura 5;
+    }
+  }
+}

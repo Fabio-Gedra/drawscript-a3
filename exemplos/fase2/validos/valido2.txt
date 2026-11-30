@@ -1,0 +1,4 @@
+tela(800, 600);
+linha(0, 0, 100, 100) traco vermelho espessura 2;
+circulo(200, 100, 30) preencher amarelo traco preto espessura 1;
+retangulo(10, 10, 80, 50) preencher verde;

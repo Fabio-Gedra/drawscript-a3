@@ -1,0 +1,7 @@
+tela(400, 300);
+grupo mover(100, 100) {
+  grupo girar(45) {
+    circulo(0, 0, 0) preencher vermelho;
+    retangulo(10, 10, 80, 0) traco azul;
+  }
+}

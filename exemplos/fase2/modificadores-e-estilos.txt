@@ -1,0 +1,5 @@
+tela(300, 250);
+// Deve preservar exatamente a ordem: girar antes de mover.
+grupo girar(30) mover(80, 60) girar(15) {
+  retangulo(0, 0, 80, 50) preencher azul traco preto preencher vermelho espessura 3;
+}
